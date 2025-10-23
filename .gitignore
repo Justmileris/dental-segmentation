@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+data/text_org.txt
+node_modules/

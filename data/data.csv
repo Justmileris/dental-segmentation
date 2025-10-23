@@ -1,0 +1,813 @@
+text,label
+
+"I've been experiencing a constant dull ache in my lower left molar since yesterday.",0  
+"When I press on my upper right tooth I feel a sharp stabbing pain.",0  
+"My gums bleed every time I brush or floss around my front teeth.",0  
+"I chipped a piece off my molar while chewing nuts earlier today.",0  
+"There's a persistent throbbing in my jaw that wakes me at night.",0  
+"I noticed a tiny blister on the inside of my cheek that's painful.",0  
+"The filling in my back tooth fell out last week and it's sensitive.",0  
+"My wisdom tooth area feels inflamed and tender to the touch.",0  
+"I get a shooting pain in my tooth when I sip cold water.",0  
+"My upper denture is rubbing and causing painful sores.",0  
+"I can't open my mouth fully without feeling discomfort in my jaw.",0  
+"There's a clicking noise when I chew on the right side.",0  
+"My teeth feel loose especially the one next to my front tooth.",0  
+"I taste metal after brushing but no bleeding is visible.",0  
+"The corner of my lip cracked and it's been bleeding.",0  
+"I have a burning sensation on my gums near the wisdom tooth.",0  
+"My mouth feels unusually dry even when I drink a lot of water.",0  
+"I've noticed a grayish spot on my tongue that hurts.",0  
+"My bite feels uneven as if one tooth sticks out too much.",0  
+"I lost part of my crown while eating popcorn yesterday.",0  
+"There's swelling under my chin and my neck glands are sore.",0  
+"I feel pressure above my top front teeth like sinus pain.",0  
+"It's painful when I bite down on crunchy foods.",0  
+"I keep getting headaches that seem to start around my temples.",0  
+"My retainer pinches my gums and leaves a sore spot.",0  
+"The back of my mouth feels tender and I have trouble swallowing.",0  
+"I got a small cut on my cheek from my braces bracket.",0  
+"There's a rough edge on my tooth that cuts my tongue.",0  
+"The back tooth next to my wisdom tooth throbs constantly at night.",0  
+"I can see a receding gum line around my canine tooth.",0  
+"I feel pain radiating from my jaw down to my ear.",0  
+"My braces bracket came loose and is poking my cheek.",0  
+"I taste blood when I wake up but I don't see where it's coming from.",0  
+"The filling on my molar is loose and clicks when I chew.",0  
+"My tongue has a white coating and it burns.",0  
+"I accidentally bit my lip and now it's swollen.",0  
+"My lower denture doesn't fit right and moves when I talk.",0  
+"I hear a popping in my jaw joint when I open wide.",0  
+"One of my front teeth is discolored and sensitive.",0  
+"The area around my implant feels hot and tender.",0  
+"My toothache gets worse when I lie flat.",0  
+"I feel a constant vibration in my jaw after the filling.",0  
+"My cheek looks puffy near my wisdom tooth.",0  
+"I have trouble closing my mouth fully without pain.",0  
+"There's a painful bump on my gum that's firm to the touch.",0  
+"I get a sharp pain under my tongue when I stretch.",0  
+"My dentures pinch the roof of my mouth.",0  
+"I have a constant bad taste even after brushing.",0  
+"My tooth feels extra sensitive after I eat ice cream.",0  
+"I've been grinding my teeth at night and my jaw aches.",0
+
+"I've had a sharp shooting pain in my upper left molar whenever I bite down.",0  
+"My gums are incredibly tender and swollen around my back teeth.",0  
+"There's a constant throbbing sensation in my lower right jaw.",0  
+"I can feel a crack in my tooth when I try to chew hard foods.",0  
+"My tooth hurts more at night keeping me awake.",0  
+"I have a painful ulcer on the roof of my mouth.",0  
+"I noticed blood when I spit after brushing this morning.",0  
+"My filling feels uneven and my bite doesn't feel right.",0  
+"I've had a metallic taste in my mouth all day.",0  
+"I feel pain radiating from my cheek to my ear.",0  
+"My wisdom tooth eruption is causing significant discomfort.",0  
+"I have difficulty swallowing because my gums are painful.",0  
+"My lower denture chafes and causes sores on my gums.",0  
+"I hear grinding noises in my jaw when I move it side to side.",0  
+"My tongue feels numb on the left side.",0  
+"I chipped my front tooth on a fork and it feels rough.",0  
+"There's a bumpy lesion on my cheek that stings.",0  
+"I can't tolerate hot drinks because my tooth is sensitive.",0  
+"My bite feels misaligned after I lost a crown.",0  
+"I woke up with severe jaw stiffness this morning.",0  
+"I've noticed pus near the base of my tooth.",0  
+"My archwire is poking into my cheek.",0  
+"I taste cotton every time I rinse my mouth.",0  
+"My back molar feels hollow and painful.",0  
+"There's an odd odor coming from a specific tooth.",0  
+"I feel a pressure point under my lower canine.",0  
+"My dental implant area is swollen and red.",0  
+"I can't chew on the left side without shooting pain.",0  
+"I have a constant scratching feeling on my gums.",0  
+"My temporary crown fell out yesterday.",0  
+"I've had intermittent numbness around my lip.",0  
+"I cracked my filling at lunch and now it causes pain.",0  
+"I have a small sore under my tongue that won't heal.",0  
+"My braces are irritating the inside of my lips.",0  
+"I hear a pop in my jaw when I yawn.",0  
+"My front tooth wiggles when I press it gently.",0  
+"I have chronic bad breath even after brushing.",0  
+"My sinus tooth feels inflamed every morning.",0  
+"I feel a hard nodule on my gum line.",0  
+"My tooth sensitivity increases with sweet foods.",0  
+"I feel a dull ache above my upper teeth all day.",0  
+"I burned my palate with hot soup and it's blistered.",0  
+"I can't close my mouth fully without discomfort.",0  
+"My gums recede every time I floss.",0  
+"I dropped my retainer and now it doesn't fit well.",0  
+"I taste a faint chemical flavor in my mouth.",0  
+"My jaw feels locked when I wake up.",0  
+"I hear a scratching sound when I bite down.",0  
+"I have tingling near my ear when I chew.",0  
+"My bite shifted after I had that filling done.",0
+
+"I've been getting a throbbing pain in my lower left molar when I lie down.",0  
+"My gums bleed every time I brush near my back teeth.",0  
+"There's a sharp stab of pain when I bite into hard foods on the right side.",0  
+"I cracked my front tooth on a coffee cup this morning.",0  
+"I feel a constant dull ache in my upper jaw above my premolars.",0  
+"My crown feels loose and hurts when I chew.",0  
+"I noticed a small white ulcer on my inner cheek that's sore.",0  
+"My jaw clicks loudly when I open wide.",0  
+"I get a shooting pain in my wisdom tooth whenever I chew.",0  
+"My mouth has been unusually dry despite drinking water.",0  
+"There's a metallic taste that won't go away after brushing.",0  
+"I lost a filling two days ago and now the tooth is sensitive.",0  
+"My front tooth has a rough edge that cuts my tongue.",0  
+"My lower denture rubs against my gums and causes sores.",0  
+"I feel pressure above my top teeth like a sinus headache.",0  
+"My bite seems uneven ever since I had that filling done.",0  
+"I've noticed my teeth feel loose when I gently wiggle them.",0  
+"My gum line is receding around my canine tooth.",0  
+"I have a painful bump on my gum next to my molar.",0  
+"There's a constant burning sensation on the roof of my mouth.",0  
+"My back molar feels hollow and aches intermittently.",0  
+"I taste blood in my mouth every morning.",0  
+"My braces wire is poking into my cheek and hurting.",0  
+"I can't open my mouth fully without pain in my jaw.",0  
+"My tooth sensitivity spikes when I drink cold water.",0  
+"There's a popping sound in my TMJ when I chew gum.",0  
+"I feel numbness on the left side of my tongue.",0  
+"My implant site is red swollen and tender.",0  
+"I cracked a filling on my premolar while eating popcorn.",0  
+"My cheek looks swollen near my wisdom tooth area.",0  
+"I keep getting headaches that seem to start in my jaw.",0  
+"There's a persistent odor coming from one of my back teeth.",0  
+"I have a small cut inside my lip from my braces bracket.",0  
+"My toothache worsens when I lie flat at night.",0  
+"There's an ulcer under my tongue that hasn't healed.",0  
+"My retainer no longer fits properly and pinches my gums.",0  
+"I hear grinding noises in my jaw when I move side to side.",0  
+"My bite shifted after I lost that temporary crown.",0  
+"I feel a constant vibration in my jaw after the root canal.",0  
+"My gums are tender and puffy around my newest filling.",0  
+"I chipped a chunk out of my molar while biting ice.",0  
+"There's a grayish patch on my tongue that stings.",0  
+"My upper denture lifts when I talk and causes discomfort.",0  
+"My tooth feels extra sensitive to sweet foods.",0  
+"I've been grinding my teeth at night and wake up sore.",0  
+"There's a hard lump in my cheek that hurts when pressed.",0  
+"My back tooth next to the wisdom tooth has a cavity I think.",0  
+"I burned my palate on hot soup and now it's blistered.",0  
+"My lip cracked at the corner and it keeps bleeding.",0
+"There's a constant itching feeling on my gums.",0
+
+"Honestly, it's just a little bit of pain in my jaw, but I'm really worried it could be something more serious.",0
+"So, Dr. Johnson, I've been experiencing this pain in my jaw for a while now, and it's been getting worse lately.",0
+"I've been having some pain in my upper back teeth that's been bothering me for weeks.",0
+"I've been experiencing a constant toothache in my lower left molar area for the past week, and it's getting worse when I chew on that side.",0
+"I have been experiencing a hard snort in my upper left quadrant of my mouth, and I can feel pulling on the jawbone",0
+
+
+
+
+
+
+"I take blood pressure medication daily and brought the list with me.",1
+"I'm allergic to penicillin and get hives.",1
+"I was diagnosed with type 2 diabetes two years ago; my last A1C was 6.9.",1
+"I'm on a blood thinner apixaban and I took it this morning.",1
+"I had a hip replacement in 2021; do I need antibiotics before dental work?",1
+"I've never had issues with local anesthesia but epinephrine makes my heart race.",1
+"I use an inhaler for asthma and had an attack last month.",1
+"I'm pregnant in my second trimester and not taking any new medications.",1
+"I've had radiation to my head and neck in the past.",1
+"I take alendronate for osteoporosis once a week.",1
+"I have a latex allergy; please use non-latex gloves.",1
+"I fainted during a tooth extraction years ago.",1
+"I had endocarditis as a teenager so I usually get antibiotic prophylaxis.",1
+"I take sertraline for anxiety and depression.",1
+"I don't smoke but I vape nicotine daily.",1
+"I drink socially maybe three drinks a week.",1
+"I had COVID-19 last year and fully recovered.",1
+"I'm not allergic to anything that I know of.",1
+"I bruise easily and bleed longer than normal.",1
+"I have sleep apnea and use a CPAP at night.",1
+"I had chemotherapy five years ago and I'm in remission.",1
+"I had my wisdom teeth removed and got dry socket before.",1
+"I grind my teeth at night and wear a night guard.",1
+"I'm taking prednisone right now for a flare-up.",1
+"I have a pacemaker; is there anything I should avoid here?",1
+"I get cold sores occasionally and I have one starting today.",1
+"I took ibuprofen this morning for pain.",1
+"I have kidney disease and see a nephrologist regularly.",1
+"My blood pressure runs high; last reading was 150 over 95.",1
+"I'm allergic to chlorhexidine; it burns and causes a rash.",1
+"I have celiac disease and follow a strict gluten-free diet.",1
+"I had a seizure once and I take levetiracetam.",1
+"I'm breastfeeding and prefer to avoid certain medications.",1
+"I take metformin and glipizide for diabetes.",1
+"I use marijuana at night to help me sleep.",1
+"I had hepatitis A as a child but no chronic liver issues.",1
+"I take clopidogrel because of a stent placed last year.",1
+"I've never had a bad reaction to antibiotics.",1
+"I have rheumatoid arthritis and take methotrexate weekly.",1
+"I'm allergic to codeine; it makes me nauseous.",1
+"I had a stroke in 2018 and take aspirin daily.",1
+"I have thyroid disease and take levothyroxine every morning.",1
+"I don't have any heart problems that I know of.",1
+"I have GERD and sometimes get acid in my mouth.",1
+"I had tuberculosis exposure and completed treatment.",1
+"I'm on Prolia injections twice a year for osteoporosis.",1
+"I have bleeding gums but I'm not on any anticoagulants.",1
+"I'm allergic to shellfish and iodine; is that relevant for dental work?",1
+"I have migraines and take sumatriptan as needed.",1
+"I'm up to date on my vaccinations including the flu shot.",1
+
+"I'm currently taking lisinopril for high blood pressure.",1
+"I had my appendix removed when I was twelve.",1
+"I'm allergic to sulfa drugs; they give me a severe rash.",1
+"I take warfarin and my INR was checked yesterday.",1
+"I have a history of heart murmur but haven't had issues.",1
+"I'm on methotrexate for psoriatic arthritis.",1
+"I had a dental abscess that required hospitalization three years ago.",1
+"I'm lactose intolerant but that shouldn't affect dental treatment.",1
+"I take gabapentin for nerve pain in my legs.",1
+"I've never had any problems with dental anesthesia before.",1
+"I'm HIV positive and my viral load is undetectable.",1
+"I had open heart surgery in 2019 for valve replacement.",1
+"I take tamoxifen for breast cancer treatment.",1
+"I have hemophilia type A and need factor VIII before procedures.",1
+"I'm on dialysis three times a week for kidney failure.",1
+"I take levothyroxine because my thyroid was removed.",1
+"I'm allergic to iodine contrast from a CT scan reaction.",1
+"I smoke about half a pack per day.",1
+"I had hepatitis C but completed treatment and I'm cured.",1
+"I take omeprazole daily for stomach ulcers.",1
+"I have Crohn's disease and take biologics.",1
+"I'm on hormone replacement therapy after menopause.",1
+"I had anaphylaxis to amoxicillin as a child.",1
+"I take insulin injections four times daily.",1
+"I have epilepsy controlled with carbamazepine.",1
+"I'm on immunosuppressants after my kidney transplant.",1
+"I had a TIA last year and take multiple medications now.",1
+"I'm allergic to latex and metal nickel.",1
+"I take clonazepam for panic disorder.",1
+"I have sickle cell disease and had a crisis two months ago.",1
+"I'm on cyclosporine for an autoimmune condition.",1
+"I had Lyme disease treated with doxycycline.",1
+"I take bisoprolol for my irregular heartbeat.",1
+"I'm currently undergoing chemotherapy for lymphoma.",1
+"I have lupus and take hydroxychloroquine.",1
+"I'm allergic to lidocaine; I need alternative numbing agents.",1
+"I take trazodone to help me fall asleep.",1
+"I had a bone marrow transplant in 2020.",1
+"I'm on testosterone replacement therapy.",1
+"I have multiple sclerosis and use injectable medications.",1
+"I take propranolol for essential tremor.",1
+"I'm allergic to aspirin; it causes stomach bleeding.",1
+"I had a heart attack five years ago.",1
+"I take colchicine for gout flare-ups.",1
+"I'm on antipsychotic medication for bipolar disorder.",1
+"I have chronic hepatitis B that's monitored regularly.",1
+"I take budesonide inhaler twice daily for COPD.",1
+"I had radiation therapy for prostate cancer.",1
+"I'm on rivaroxaban after deep vein thrombosis.",1
+"I have type 1 diabetes since childhood.",1
+
+"I have a family history of heart disease so I get regular check-ups.",1
+"I'm taking atorvastatin for high cholesterol levels.",1
+"I had my tonsils removed as a kid no complications.",1
+"I'm allergic to nuts; I carry an EpiPen just in case.",1
+"I use a nebulizer for my chronic bronchitis.",1
+"I had a knee surgery last year and am on pain meds.",1
+"I'm on birth control pills and they affect my gums sometimes.",1
+"I have a history of sinus infections that require antibiotics.",1
+"I take vitamin D supplements because of deficiency.",1
+"I've had no adverse reactions to dental X-rays.",1
+"I'm being treated for depression with fluoxetine.",1
+"I had a C-section with my last child; no issues.",1
+"I take calcium and vitamin D for bone health.",1
+"I have asthma triggered by pollen and use fluticasone.",1
+"I'm on a low-dose aspirin regimen for prevention.",1
+"I had glandular fever in my twenties.",1
+"I take furosemide for swelling in my ankles.",1
+"I'm allergic to bee stings and have had immunotherapy.",1
+"I have irritable bowel syndrome managed with diet.",1
+"I take simvastatin in the evenings.",1
+"I had a broken jaw from an accident years ago.",1
+"I'm on estrogen patches for hormone therapy.",1
+"I have a peanut allergy that's severe.",1
+"I use a walker due to arthritis in my hips.",1
+"I take losartan for hypertension.",1
+"I had mononucleosis during college.",1
+"I'm on antidepressants and see a therapist monthly.",1
+"I have a history of migraines since puberty.",1
+"I take iron supplements for anemia.",1
+"I had a hysterectomy five years ago.",1
+"I'm allergic to pollen and take antihistamines.",1
+"I have GERD and avoid spicy foods.",1
+"I take gabapentin for fibromyalgia pain.",1
+"I had chickenpox as a child.",1
+"I'm on beta-blockers for anxiety.",1
+"I have eczema that flares up seasonally.",1
+"I take metformin for prediabetes.",1
+"I had a skin cancer removed from my face.",1
+"I'm allergic to mold and keep my home clean.",1
+"I have high cholesterol and watch my diet.",1
+"I take antacids for heartburn.",1
+"I had pneumonia last winter.",1
+"I'm on thyroid medication and get levels checked.",1
+"I have allergies to dust mites.",1
+"I take pain relievers for chronic back pain.",1
+"I had a urinary tract infection recently.",1
+"I'm on folic acid supplements.",1
+"I have a history of ear infections.",1 
+"I take probiotics for gut health.",1 
+"I had shingles two years ago.",1
+
+"I've been dealing with a mild asthma flare-up for the past few months.",1
+"Dr. Smith, as per our previous visit, I'm going to need some updates on my medical history.",1
+"My last cavity filling surgery was four months ago and it has been bothering me lately.",1
+"My allergy to latex and penicillin.",1
+"I have been noticing a pattern of persistent tooth sensitivity for two years",1
+
+
+
+
+
+“I can see mild gum inflammation around your lower front teeth today.",2
+“There is a small cavity starting between your back molars on the X-ray.",2
+“I'm seeing bleeding when I gently probe these gums which suggests gingivitis.",2
+“Your pocket depths are 4 to 5 millimeters on the upper left so we need to address gum health.",2
+“There is plaque and hardened tartar buildup behind your lower front teeth.",2
+“I see light mobility on this lower molar likely related to bone support.",2
+“The enamel on your back teeth shows wear facets consistent with nighttime grinding.",2
+“There's a small chip on your upper right premolar but no nerve involvement.",2
+“I can see a hairline crack in this lower molar that we should monitor.",2
+“This old filling has a slight gap at the edge which can let bacteria in.",2
+“Your root canal tooth looks stable with no signs of infection on the X-ray.",2
+“I see a dark area at the tip of this root that suggests a chronic infection.",2
+“Bone levels around these lower molars are reduced by about 30 percent.",2
+“You have about 2 millimeters of gum recession on the upper canines.",2
+“Your lower right wisdom tooth is partly erupted and the gum around it is inflamed.",2
+“Your mouth looks dry and the saliva is thick which can increase cavity risk.",2
+“Your tongue edges are scalloped which we often see with clenching.",2
+“There is a white patch on your cheek that looks like friction from biting.",2
+“This small sore on your lower lip appears to be an aphthous ulcer.",2
+“I don't see any new cavities today and your hygiene looks good.",2
+“There is heavy tartar buildup behind the lower front teeth that needs a deeper cleaning.",2
+“The staining on your teeth is surface level from coffee and can be polished.",2
+“I can see mild fluorosis mottling on the enamel which is cosmetic only.",2
+“Your lip frenum attaches high between the front teeth but it isn't causing issues.",2
+“You have tenderness at the right jaw joint that may be related to clenching.",2
+“Your bite shows a slight crossbite on the left side.",2
+“I'm seeing mild crowding in the lower front teeth likely from retainer relapse.",2
+“Your upper canine is delayed in erupting and may need an orthodontic look.",2
+“The implant area looks healthy with firm tissue and no bleeding.",2
+“There is early inflammation around the implant that will improve with better cleaning.",2
+“The crown edge on this upper molar is slightly open and can trap plaque.",2
+“The bridge contacts are tight so a floss threader will work best here.",2
+“Your denture has created a sore spot on the left cheek that we can adjust.",2
+“I notice mild halitosis that seems related to plaque on the tongue.",2
+“The X-ray shows tartar deposits under the gums on the lower molars.",2
+“This tooth has a widened ligament space likely from heavy bite forces.",2
+“Your sensitivity on this upper premolar is consistent with gum recession.",2
+“I see flattening on the biting edges of your front teeth from wear.",2
+“There are small notches near the gumline from brushing too hard.",2
+“These V-shaped lesions on the premolars are abfraction from flexing.",2
+“I found and removed some residual cement around the crown.",2
+“Your extraction site is healing well and the tissue looks healthy.",2
+“The sinus floor is close to the upper molar roots which is normal here.",2
+“There appears to be a small extra tooth bud that doesn't need treatment.",2
+“The gum around your lower wisdom tooth is inflamed consistent with pericoronitis.",2
+“Your calculus score is high so we should schedule scaling and root planing.",2
+“Your plaque score has improved since the last visit.",2
+“Your oral cancer screening today was clear with no suspicious areas.",2
+“Food is getting trapped between these molars because the contact is slightly open.",2
+“There is a small cavity starting under the old filling on this lower molar.",2
+
+"I notice some calculus deposits along the gumline of your lower molars.",2
+"There's a moderate amount of plaque accumulation on the lingual surfaces.",2
+"Your gingival tissues appear healthy with good pink coloration today.",2
+"I can see signs of bruxism on the occlusal surfaces of your posterior teeth.",2
+"This tooth shows sensitivity to cold which may indicate exposed dentin.",2
+"There's a small radiolucency at the apex of tooth number fourteen.",2
+"Your periodontal probing depths are within normal limits at 2 to 3 millimeters.",2
+"I see some attrition on the incisal edges of your anterior teeth.",2
+"The amalgam restoration in tooth eighteen has marginal breakdown.",2
+"Your oral mucosa looks healthy with no lesions or abnormalities.",2
+"There's slight mobility on tooth thirty which concerns me.",2
+"I notice some decalcification spots on the facial surfaces of your incisors.",2
+"Your interdental papillae show signs of inflammation and bleeding.",2
+"The composite filling on tooth three has some marginal staining.",2
+"I can see evidence of enamel erosion on the palatal surfaces.",2
+"Your bite alignment shows some anterior guidance issues.",2
+"There's a furcation involvement on the lower left first molar.",2
+"I notice your gag reflex is quite sensitive today.",2
+"The crown on tooth fifteen has excellent marginal integrity.",2
+"Your salivary flow seems reduced, which can affect cavity risk.",2
+"I see some food impaction between teeth twelve and thirteen.",2
+"There's mild erythema around the gingival margins bilaterally.",2
+"Your third molars are fully impacted and may need evaluation.",2
+"I notice some calculus extending subgingivally on these posterior teeth.",2
+"The radiograph shows adequate bone support around your implants.",2
+"Your oral hygiene has improved significantly since last visit.",2
+"There's a mesial carious lesion forming on tooth nineteen.",2
+"I can see some gingival hyperplasia in the anterior region.",2
+"Your fremitus test is positive on tooth nine.",2
+"The panoramic X-ray shows no pathology in the maxillary sinuses.",2
+"I notice some Class I mobility on several lower anteriors.",2
+"Your bite registration shows a slight anterior open bite.",2
+"There's some fremitus detected on the upper central incisors.",2
+"I can see nicotine staining on the lingual surfaces.",2
+"Your gingival architecture has good scalloping and contour.",2
+"The periapical radiograph shows a periapical abscess forming.",2
+"I notice your tongue is coated, which can harbor bacteria.",2
+"There's a diastema between your upper central incisors.",2
+"Your probing reveals some isolated 5 millimeter pockets.",2
+"I can see extrinsic staining that will polish off easily.",2
+"The vitality test on tooth eight shows a delayed response.",2
+"Your occlusion is stable with good posterior support.",2
+"There's some recession exposing root surfaces on the buccal side.",2
+"I notice your tori are quite pronounced on the palate.",2
+"The bitewing X-rays show interproximal decay between teeth twenty-nine and thirty.",2
+"Your gingival bleeding index score is higher than we'd like.",2
+"I can see evidence of tooth resorption on this lower incisor.",2
+"Your periodontal ligament space appears widened on tooth twelve.",2
+"There's a horizontal bone loss pattern in the posterior regions.",2
+"I notice your palatal rugae pattern is normal and healthy.",2
+
+"I'm observing mild inflammation around your back molars indicating early gingivitis.",2  
+"This X-ray shows a small radiolucency at the apex of the root suggesting a possible abscess.",2  
+"Your probing depths on the lower left premolars measure 4 millimeters so we'll monitor those areas.",2  
+"I see enamel erosion on your upper front teeth likely from frequent acid exposure.",2  
+"There's a hairline fracture on this molar that we should watch over the next few months.",2  
+"The composite filling on tooth number six has marginal staining but remains intact.",2  
+"Your gum recession measures about 2 millimeters on the lower canine.",2  
+"I notice tartar buildup along the gumline that will require scaling today.",2  
+"There's slight mobility on your lower incisor possibly due to bone support loss.",2  
+"I see attrition facets on the occlusal surfaces from nighttime grinding.",2  
+"Your wisdom tooth is partially impacted and the surrounding tissue is inflamed.",2  
+"The bitewing films reveal an interproximal cavity between teeth two and three.",2  
+"I observe a white patch on your cheek that appears to be benign keratosis.",2  
+"Your oral mucosa looks healthy with no ulcerations or suspicious lesions.",2  
+"There's mild halitosis that seems related to plaque accumulation on the tongue.",2  
+"I detect a widening of the periodontal ligament space on this tooth.",2  
+"The implant site shows stable bone levels with no signs of peri-implantitis.",2  
+"Your frenulum is slightly tight but not causing gum recession.",2  
+"I see a small area of enamel decalcification near the gumline.",2  
+"There's evidence of external resorption on the root surface of this tooth.",2  
+"Your salivary flow appears low which may increase caries risk.",2  
+"I notice slight gingival hyperplasia around your crowns.",2  
+"The bite analysis shows a posterior crossbite on the left side.",2  
+"I detect a minor vertical crack on the molar crown that is asymptomatic for now.",2  
+"Your occlusion reveals an anterior open bite pattern.",2  
+"The radiograph indicates horizontal bone loss of about 30 percent.",2  
+"I observe mild erosion on the palatal surfaces from gastric reflux.",2  
+"Your periapical radiograph shows no periapical pathology.",2  
+"There's a V-shaped notch at the cervical margin indicating abfraction.",2  
+"I see marginal breakdown on the amalgam restoration in tooth ten.",2  
+"Your posterior teeth show slight discoloration from dietary staining.",2  
+"I observe early plaque accumulation in the posterior furcations.",2  
+"The gingival contour is healthy with good scalloping.",2  
+"I notice a mild ulceration on the lower lip consistent with a canker sore.",2  
+"Your cheek-bite test is negative for fremitus.",2  
+"The panoramic X-ray reveals no unerupted supernumerary teeth.",2  
+"I detect mild calculus under the gum tissue that will need root planing.",2  
+"Your fluoride uptake appears normal with no excessive mottling.",2  
+"I see early signs of stress fractures in the porcelain crown.",2  
+"Your bite shows even contacts on both sides.",2  
+"There's slight inflammation around the posts of your new bridge.",2  
+"I observe slight hyperpigmentation on your gingival margin.",2  
+"Your tongue is lightly coated which can harbor bacteria.",2  
+"I detect a small radiopaque foreign object near the molar root.",2  
+"Your lip seal is adequate but you exhibit mouth-breathing patterns.",2  
+"I notice your chewing surfaces have minor wear facets.",2  
+"The vitality test on this premolar returned a sluggish response.",2  
+"I observe a shallow pocket formation in the lower anterior region.",2  
+"Your implant crown shows excellent occlusal integration.",2  
+"I see mild gingival bleeding upon probing indicating inflammation.",2
+
+“We've noticed some subtle changes in your gum tissue – there's a small bit of inflammation around the margins of your last molar.”,2
+"Our dentist has noticed several clinical findings on your teeth that may be indicative of decay or gum disease.",2
+"The X-ray images and explaining any abnormalities that were discovered in the dental examination.",2
+"Cavities in your molars and signs of gum inflammation. I'd like to discuss treatment options for these issues with you today.",2
+"The findings indicated no significant difference in tooth health.",2
+
+
+
+
+
+“I'd like to walk you through your treatment plan and explain why each step is recommended.”,3
+“Based on your exam and X-rays the plan includes a deep cleaning followed by two fillings.”,3
+“We'll start with the urgent tooth today and schedule the remaining work over the next month.”,3
+“You have options and I'll outline the pros and cons of each so you can decide comfortably.”,3
+“This plan focuses on stopping the decay now and preventing future problems.”,3
+“I've prioritized the treatments by urgency to help with budgeting and scheduling.”,3
+“If pain increases we can adjust the sequence and bring forward the root canal.”,3
+“Your insurance should cover part of this and our coordinator can verify exact amounts.”,3
+“Clinically a crown will protect this cracked tooth better than a large filling.”,3
+“We can space the appointments to minimize downtime and spread out costs.”,3
+“I want to make sure you understand each step so please stop me with questions anytime.”,3
+“The conservative option is monitoring but the predictable option is replacing the old filling.”,3
+“For the implant site we'll plan extraction bone graft and then implant after healing.”,3
+“Your gums show inflammation so periodontal therapy is an important part of this plan.”,3
+“We can use numbing gel and local anesthesia to keep you comfortable during the procedures.”,3
+“Sedation is available if dental anxiety is a concern for you.”,3
+“I'll document everything and give you a printed copy of the treatment sequence.”,3
+“The whitening should come after we complete the fillings to match the final shade.”,3
+“To keep costs down we can repair this filling now and reassess the crown later.”,3
+“Your bite is contributing to the wear so a night guard is included in the plan.”,3
+“We'll start on the upper left next visit because that area needs attention first.”,3
+“If you prefer we can do the cleaning and one filling in a single longer appointment.”,3
+“The estimate shows your portion after insurance and there are payment plans available.”,3
+“Long term this plan restores function and improves the aesthetics you asked about.”,3
+“I recommend replacing the missing tooth to prevent shifting and bite issues.”,3
+“We'll take photos today to track progress and help with shade matching later.”,3
+“The root canal saves the tooth and avoids extraction which is why it's prioritized.”,3
+“If sensitivity persists after the filling we'll reassess and adjust the bite.”,3
+“Your healing time between visits will be about one to two weeks.”,3
+“Before we begin I'll review the consent and answer any final questions.”,3
+“Preventive fluoride treatments are part of the plan to reduce future cavities.”,3
+“Let's align the plan with your travel dates so you're comfortable and symptom-free.”,3
+“We'll coordinate with your physician regarding your medications before surgery.”,3
+“I suggest starting with the side that's bothering you most to give you quick relief.”,3
+“We'll replace the broken filling and check the adjacent teeth for early decay.”,3
+“Orthodontic alignment is optional but it would improve cleaning access and wear.”,3
+“I'll use rubber dam isolation to keep the area dry and improve bonding.”,3
+“This temporary crown will protect the tooth until the lab makes the final one.”,3
+“For the implant we'll confirm bone volume with a 3D scan before scheduling.”,3
+“We can stage the extractions so you're always able to chew comfortably.”,3
+“Your plan includes recall cleanings every three months while the gums heal.”,3
+“If you grind at night the guard will protect your new restorations.”,3
+“We'll adjust the plan if your symptoms change or if insurance feedback requires it.”,3
+“I'll mark the highest-value items so you can choose what to do first.”,3
+“You'll leave today with detailed aftercare instructions for each procedure.”,3
+“We'll verify shade and fit together before cementing the crown.”,3
+“This filling is close to the nerve so mild sensitivity afterward is normal.”,3
+“If you prefer fewer visits we can cluster treatments by quadrant.”,3
+“I recommend a follow-up in two weeks to evaluate healing and reassess the plan.”,3
+“Once everything is stable we'll move to maintenance and regular checkups.”,3
+
+"Let me explain the sequence we'll follow to restore your oral health completely.",3
+"The treatment plan addresses three cavities, one crown, and gum disease management.",3
+"We can break this into phases so it's more manageable financially and time-wise.",3
+"I've marked the urgent items in red and the elective procedures in blue.",3
+"Your front tooth needs attention first since it's visible and structurally compromised.",3
+"This plan targets the infection before we do any cosmetic improvements.",3
+"I recommend completing the root canal within two weeks to avoid complications.",3
+"We'll need four appointments total, each lasting about 60 to 90 minutes.",3
+"The good news is your bone structure supports the implant without additional grafting.",3
+"Let me show you the X-ray so you understand why this tooth needs extraction.",3
+"I've written down each procedure with the estimated cost beside it for clarity.",3
+"Your plan includes preventive sealants on the molars to protect against new decay.",3
+"We can postpone the cosmetic bonding until the health issues are resolved.",3
+"I want to save this tooth if possible, which is why the crown is recommended.",3
+"The periodontal treatment will take precedence over the fillings due to bone loss.",3
+"You'll need antibiotics before the extraction because of your heart condition.",3
+"I'm suggesting a bridge here rather than an implant based on your budget concerns.",3
+"The treatment timeline spans approximately three months from start to finish.",3
+"We'll take impressions today for the custom night guard to protect your investment.",3
+"Your insurance has an annual maximum, so we can split this across calendar years.",3
+"I can modify the plan if you prefer composite over amalgam fillings.",3
+"The temporary filling buys us time, but definitive treatment shouldn't wait past December.",3
+"We'll coordinate with your orthodontist to ensure the implant placement aligns with their plan.",3
+"I've included digital photos in your chart to track changes as we progress.",3
+"The wisdom teeth extraction should happen before starting the braces.",3
+"We can provide sedation options if multiple procedures in one visit appeals to you.",3
+"Your bite needs adjustment after the crown placement, which I've scheduled for day seven.",3
+"I recommend replacing the old mercury fillings with ceramic for durability and aesthetics.",3
+"The plan prioritizes pain relief first, then functional restoration, then cosmetic work.",3
+"We'll monitor the small cavity every six months instead of filling it immediately.",3
+"I've prepared alternative options if you decide against the recommended course.",3
+"Your gum recession requires soft tissue grafting to prevent further root exposure.",3
+"The denture fabrication takes about six weeks after the extractions heal.",3
+"I suggest treating both upper quadrants first since that's where most damage is.",3
+"We'll apply desensitizing agents before starting the whitening process.",3
+"Your periodontal maintenance visits are scheduled quarterly as part of this plan.",3
+"I can refer you to our endodontist if you prefer a specialist for the root canal.",3
+"The plan includes taking new radiographs in six months to verify healing.",3
+"We'll cement the crown permanently only after you approve the fit and color.",3
+"I've noted your latex allergy to ensure we use appropriate materials throughout treatment.",3
+"The veneer preparation is minimally invasive and reversible if you change your mind.",3
+"Your plan factors in the pregnancy, so we'll delay X-rays and certain medications.",3
+"I recommend starting with the diagnostic wax-up to preview the final smile design.",3
+"We can adjust appointment lengths if sitting for long periods is uncomfortable.",3
+"The treatment addresses both function and aesthetics to meet your goals.",3
+"I'll provide written post-operative instructions after each procedure for reference.",3
+"Your plan includes fluoride varnish applications at every cleaning visit.",3
+"We need to stabilize the periodontal disease before placing any new restorations.",3
+"I've outlined the risks and benefits of each option so you can make informed decisions.",3
+"The final step is a comprehensive exam to ensure everything functions properly together.",3
+
+“Your treatment plan begins with a thorough cleaning to remove plaque and tartar buildup.”,3
+“We'll address the fractured tooth next by placing a protective crown to prevent further damage.”,3
+“I've outlined the steps for your full mouth rehabilitation starting with extractions.”,3
+“The plan includes scaling and root planing for the gum pockets deeper than four millimeters.”,3
+“We can schedule the implant consultation after your initial healing phase concludes.”,3
+“Your options range from a simple filling to a more extensive inlay for this cavity.”,3
+“I recommend fluoride treatments every three months as part of your preventive care.”,3
+“The treatment sequence prioritizes relieving your current pain before cosmetic enhancements.”,3
+“We'll use digital impressions to create accurate models for your restorations.”,3
+“Your plan accounts for the alignment issues contributing to your tooth wear.”,3
+“I suggest a phased approach to make the orthodontics more affordable over time.”,3
+“The extraction site will need a socket preservation graft to maintain bone density.”,3
+“We'll monitor the healing with follow-up X-rays at one and three months post-op.”,3
+“Your insurance covers 80% of the diagnostic fees which we'll apply first.”,3
+“The plan incorporates bite analysis to ensure all new work fits your occlusion.”,3
+“I can adjust the timeline if your work schedule requires evening appointments.”,3
+“We'll start with the upper arch restorations since that's causing your discomfort.”,3
+“The veneer trial will let you see the proposed smile before committing.”,3
+“Your treatment includes antimicrobial rinses to control the bacterial load.”,3
+“I recommend a custom-fitted mouthguard to protect against sports-related injuries.”,3
+“The plan details the porcelain material choices for natural-looking results.”,3
+“We'll coordinate the endodontic therapy with a specialist for the best outcome.”,3
+“Your gum health improves with the laser therapy integrated into this plan.”,3
+“The total cost breakdown shows flexible payment options through our finance partner.”,3
+“I've included space maintainers for the pediatric aspects of your family's plan.”,3
+“The treatment addresses the enamel erosion from acid reflux with protective sealants.”,3
+“We can incorporate TMJ therapy if jaw pain persists after the initial adjustments.”,3
+“Your plan emphasizes minimally invasive techniques to preserve natural tooth structure.”,3
+“I suggest delaying the whitening until after the orthodontic phase completes.”,3
+“The bridge design spans three units to replace the missing central incisor.”,3
+“We'll use sedation dentistry for the longer procedures if you feel anxious.”,3
+“Your treatment plan integrates dietary advice to support oral healing.”,3
+“I recommend annual panoramic X-rays to track any changes in your jawbone.”,3
+“The plan covers the full diagnostic workup before any irreversible steps.”,3
+“We'll fabricate the partial denture after confirming the soft tissue adaptation.”,3
+“Your bite guard will be adjusted at the next visit for optimal comfort.”,3
+“The treatment sequence allows for interim evaluations to fine-tune as needed.”,3
+“I've prioritized the posterior restorations to restore your chewing efficiency first.”,3
+“The plan includes hypersensitivity management with specialized toothpastes.”,3
+“We can explore all-ceramic options for the anterior teeth to enhance aesthetics.”,3
+“Your medical history influences the antibiotic prophylaxis in this protocol.”,3
+“The treatment incorporates occlusal equilibration to balance your forces.”,3
+“I suggest a six-month recall schedule once the active phase ends.”,3
+“The plan details the composite bonding for closing the diastema gaps.”,3
+“We'll use 3D printing for the surgical guide in your implant placement.”,3
+“Your treatment addresses the crossbite with clear aligner therapy options.”,3
+“The cost estimate reflects the premium materials for longevity.”,3
+“I recommend starting the periodontal recall program immediately after therapy.”,3
+“The plan includes emergency protocols should any issues arise between visits.”,3
+“We'll finalize the treatment after reviewing your feedback on the mock-up.”,3
+
+"We've developed a treatment plan that includes scaling and root planing",3
+"Dentist recommended teeth cleaning and root canals.",3
+"The dentist explained the proper brushing and flossing techniques.",3
+"This comprehensive approach includes regular cleanings and fillings for any cavities",3
+"X-rays may be used for routine checks due to their effectiveness while fluorines are recommended for long-term care.",3
+
+
+
+
+
+"Brush twice a day for two minutes with fluoride toothpaste.",4
+"Use a soft bristle toothbrush and gentle pressure.",4
+"Replace your toothbrush every three months or sooner if the bristles fray.",4
+"Floss once a day to clean where the brush cannot reach.",4
+"Slide the floss under the gumline and hug each tooth in a C shape.",4
+"An interdental brush can help clean wider spaces between teeth.",4
+"A water flosser is helpful around braces implants and bridges.",4
+"Aim the brush at a 45 degree angle toward the gumline.",4
+"Do not scrub hard because that can wear enamel and irritate gums.",4
+"Brush your tongue to reduce bad breath and bacteria.",4
+"Choose a fluoride mouthrinse if you have a high cavity risk.",4
+"Limit sugary snacks and drinks to protect your enamel.",4
+"Rinse with water after acidic drinks like soda or sports drinks.",4
+"Wait 30 minutes to brush after acidic foods to avoid erosion.",4
+"Chew sugar free gum to stimulate saliva and protect teeth.",4
+"Drink water often to help with dry mouth.",4
+"Tell me about any medications because many can cause dry mouth.",4
+"Use a night guard if you grind your teeth to prevent wear and fractures.",4
+"Wear a mouthguard during sports to protect your teeth and lips.",4
+"If your gums bleed keep flossing gently and the bleeding should improve.",4
+"Red swollen or tender gums are signs of gingivitis that we can reverse.",4
+"For gum disease we may recommend scaling and root planing.",4
+"Dental x rays help us find problems we cannot see during the exam.",4
+"Regular checkups every six months help prevent bigger issues.",4
+"Some people need more frequent cleanings based on their risk.",4
+"Use desensitizing toothpaste if you have sensitive teeth.",4
+"Avoid using your teeth to open packages to prevent chips.",4
+"Smoking and vaping increase gum disease and implant failure risk.",4
+"Manage reflux with your physician because acid can erode teeth.",4
+"During pregnancy maintain cleanings because hormones can inflame gums.",4
+"If you have diabetes keep blood sugar steady to support gum health.",4
+"After an extraction bite on gauze and avoid rinsing for the first day.",4
+"Skip straws and hot liquids after surgery to protect the clot.",4
+"Take pain medicine as directed and call us if pain worsens.",4
+"Do not stop antibiotics early even if you feel better.",4
+"Whitening can cause temporary sensitivity so use it slowly.",4
+"Custom trays give safer whitening with better gel control.",4
+"Sealants protect the grooves of back teeth in children and adults.",4
+"Electric toothbrushes can improve plaque removal for many people.",4
+"Brush the gumline and the back teeth because plaque hides there.",4
+"Clean around crowns and implants carefully to prevent inflammation.",4
+"Retainers and aligners must be brushed daily and kept in a case.",4
+"Remove plaque every day because plaque hardens into tartar within days.",4
+"If a filling feels high let us adjust it to protect the tooth.",4
+"Call us right away if a tooth is knocked out and keep it moist.",4
+"Sensitivity to cold often improves with consistent gentle brushing.",4
+"Choose snacks like cheese nuts and vegetables to support oral health.",4
+"Small cavities can be arrested with fluoride and good habits.",4
+"Your saliva protects teeth so stay hydrated through the day.",4
+"We will personalize your home care plan based on your risk and goals.",4
+
+"Cavities form when bacteria produce acid that dissolves your enamel.",4
+"Plaque is a sticky biofilm that forms constantly on your teeth.",4
+"Tartar is hardened plaque that only we can remove with instruments.",4
+"Fluoride strengthens enamel and can reverse early decay spots.",4
+"Your saliva contains minerals that help repair small areas of damage.",4
+"Xylitol in sugar free products can reduce cavity causing bacteria.",4
+"Avoid brushing right after vomiting because acid softens enamel temporarily.",4
+"Bad breath often comes from bacteria on the tongue and between teeth.",4
+"Receding gums expose root surfaces that are more prone to decay.",4
+"Bone loss from gum disease is permanent but we can stop progression.",4
+"Crowns protect weakened teeth and restore function for many years.",4
+"Root canals remove infection and save teeth that would otherwise be extracted.",4
+"Implants need the same cleaning attention as natural teeth.",4
+"Dentures should be removed at night to let gums rest.",4
+"Clean dentures daily with a soft brush and denture cleaner.",4
+"Partial dentures have clasps that need careful cleaning around them.",4
+"Bridges require floss threaders to clean underneath the false tooth.",4
+"Orthodontic wax can cover brackets that irritate your cheeks.",4
+"Rubber bands for braces work only if you wear them as directed.",4
+"Clear aligners must be worn 22 hours daily to stay on schedule.",4
+"Remove aligners before eating or drinking anything except water.",4
+"Whitening works on natural teeth but not on crowns or fillings.",4
+"Professional cleanings remove buildup that causes gum inflammation.",4
+"We use local anesthesia to keep you comfortable during procedures.",4
+"Numbness after an appointment usually wears off within a few hours.",4
+"Temporary crowns are fragile so avoid sticky or hard foods.",4
+"Sugarless gum after meals helps clean teeth when you cannot brush.",4
+"Acidic foods and drinks can soften enamel over time.",4
+"Sip beverages quickly rather than nursing them for long periods.",4
+"Baby teeth hold space for permanent teeth and need proper care.",4
+"Bring children for their first visit by age one or when teeth appear.",4
+"Thumb sucking past age three can affect how teeth align.",4
+"Sippy cups with milk or juice can cause decay if used at bedtime.",4
+"Wipe an infant's gums with a damp cloth after feeding.",4
+"Use only a rice grain sized amount of fluoride toothpaste for toddlers.",4
+"Children can brush independently around age seven or eight.",4
+"Fluoride varnish applied here protects teeth for several months.",4
+"Baby teeth falling out early may require a space maintainer.",4
+"Permanent molars arrive around age six and need extra cleaning attention.",4
+"Sports drinks are acidic and sugary so rinse well after consuming them.",4
+"Energy drinks can erode enamel quickly due to high acid content.",4
+"Dry mouth increases cavity risk so we may prescribe special products.",4
+"Some blood pressure medications reduce saliva production.",4
+"Chemotherapy can affect oral tissues so keep us informed of treatment.",4
+"Pregnancy gingivitis is common but reversible with good oral hygiene.",4
+"Heart valve issues may require antibiotics before certain dental work.",4
+"Inform us of joint replacements as some procedures need prophylaxis.",4
+"We can coordinate care with your physician for systemic conditions.",4
+"Schedule your next appointment before leaving to maintain consistency.",4
+"Call immediately if you experience swelling fever or severe pain.",4
+
+"Enamel is the hard outer layer that protects your teeth from wear.",4
+"Dentin is softer underneath enamel and more sensitive to decay.",4
+"Pulp contains nerves and blood vessels that keep teeth alive.",4
+"Gingiva is the gum tissue that surrounds and protects the teeth.",4
+"Periodontal ligaments anchor teeth firmly in the jawbone.",4
+"Alveolar bone supports the roots and reshapes with tooth movement.",4
+"Salivary glands produce saliva that neutralizes acids and washes away food.",4
+"Parotid glands are the largest and located near the ears.",4
+"Submandibular glands sit under the jaw and aid digestion.",4
+"Sublingual glands are under the tongue and provide constant moisture.",4
+"Amylase in saliva begins breaking down starches right in your mouth.",4
+"Bicarbonate in saliva buffers acids to maintain a neutral pH.",4
+"Antibodies in saliva fight bacteria and prevent infections.",4
+"Dehydration reduces saliva flow and increases decay risk.",4
+"Medications like antihistamines often cause dry mouth as a side effect.",4
+"Suck on sugar free lozenges to stimulate saliva production.",4
+"Prescription saliva substitutes can help if dry mouth persists.",4
+"Periodontitis destroys supporting tissues and leads to tooth loss.",4
+"Deep cleanings remove bacteria below the gumline in pockets.",4
+"Laser therapy can reduce inflammation in advanced gum disease.",4
+"Antibacterial rinses like chlorhexidine control plaque during treatment.",4
+"Antibiotic gels target specific infections in periodontal pockets.",4
+"Soft tissue grafts cover exposed roots and prevent further recession.",4
+"Bone grafts regenerate lost jawbone around teeth or implants.",4
+"Flap surgery folds back gums to clean and reshape bone.",4
+"Regenerative procedures use membranes to encourage tissue regrowth.",4
+"Home care is essential even after gum surgery for lasting results.",4
+"Electric flossers make cleaning between teeth easier for beginners.",4
+"Interdental picks suit those with tight spaces between teeth.",4
+"Proxa brushes are angled to reach behind molars effectively.",4
+"Single tuft brushes clean around brackets and wires well.",4
+"Sulcus toothbrushes reach just under the gumline for better hygiene.",4
+"Travel kits with mini brushes and floss keep routines consistent.",4
+"Smart toothbrushes track brushing time and coverage via apps.",4
+"Pressure sensors prevent overbrushing and gum damage.",4
+"Timers ensure you brush all areas for the full two minutes.",4
+"UV sanitizers clean toothbrushes and kill bacteria overnight.",4
+"Case studies show consistent routines reduce cavities by up to 40%.",4
+"Evidence based guidelines recommend fluoride for all ages.",4
+"ADA seal verifies products meet safety and efficacy standards.",4
+"Research links poor oral health to heart disease and diabetes.",4
+"Studies show flossing reduces gum bleeding within two weeks.",4
+"Longitudinal data confirms regular checkups extend tooth life.",4
+"Biomarkers in saliva can detect early disease signs.",4
+"Digital impressions replace messy molds for crowns and aligners.",4
+"3D printing creates precise models for treatment planning.",4
+"Intraoral scanners capture smiles for cosmetic previews.",4
+"Cone beam CT provides detailed 3D views of jaw structures.",4
+"AI tools analyze x rays for faster cavity detection.",4
+"Tele dentistry allows follow up consultations from home.",4
+
+"the root canal involves numbing the area, and it's important to follow the instructions carefully",4
+"The root canal process involves removing any infected pulp tissue from your tooth, cleaning it thoroughly",4
+"Let's start with how to maintain good oral hygiene at home.",4
+"Time to discuss the importance of maintaining good oral hygiene and the benefits of regular dental check-ups.",4
+"Yes, visiting the dentist twice a year is a good idea for keeping your dental health running smoothly!",4
