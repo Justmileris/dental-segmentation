@@ -74,6 +74,9 @@ Create a virtual environment using the provided environment.yml file.
 
 
 # How to run
+
+### Locally
+
 To run a "Jupyter Notebook" - make sure it is installed in Python environment.
 Activate Python environment and run:
 ```
@@ -82,6 +85,13 @@ jupyter notebook
 - src.ipynb - most of the logic
 - src_2_inference.ipynb - fine-tuned model BERT load and inference
 - src_3_export.ipynb - export fine-tuned BERT model to ONNX format
+
+### On Google Colab
+- Upload folder “data” to Google drive
+- Open Google Colab https://colab.research.google.com/
+- In Google Colab import notebook from the GitHub (GitHub -> paste notebook url)
+- Make a notebook copy and save to Google drive (File -> New notebook in Drive)
+- Update folder “data” path in notebook
 
 
 
